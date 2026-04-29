@@ -16,7 +16,7 @@ await connectDB()
 app.use(express.json({limit: '10mb'}));
 app.use(express.urlencoded({extended: true, limit: '10mb'}))
 app.use(cors({
-  origin: "resume-builder-devs.netlify.app"
+  origin: "https://resume-builder-devs.netlify.app"
 }));
 
 
